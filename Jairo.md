@@ -14,8 +14,8 @@ que hice esto
 
 # Mes 2
 
-
 ## Semana 1
+si la hice 5%
 
 ## Semana 2
 
