@@ -2,11 +2,14 @@
 
 
 ## Semana 1
-
+ Actividad 1
+si la hice, 
+que hice esto
 
 
 ## Semana 2
-
+si la hice, 
+que hice esto
 
 
 # Mes 2
