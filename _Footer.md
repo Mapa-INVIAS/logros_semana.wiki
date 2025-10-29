@@ -5,5 +5,5 @@
 - Depuración de los puntos de atropellamientos
 
 ## Semana 2
-En la fase de preprocesamiento, sobre los puntos depurados se aplica K de ripley y así medir si los atropellamientos presentan agrupación a distintas distancias.
-Se presenta como ejemplo un Visor piloto que muestra el raster superpuesto a una vía de ejemplo y los resultados del modelo.
+- En la fase de preprocesamiento, sobre los puntos depurados se aplica K de ripley y así medir si los atropellamientos presentan agrupación a distintas distancias.
+- Se presenta como ejemplo un Visor piloto que muestra el raster superpuesto a una vía de ejemplo y los resultados del modelo.
